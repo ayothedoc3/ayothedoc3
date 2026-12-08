@@ -21,6 +21,16 @@ I'm a passionate **Full-Stack Developer** with a unique background as a **Medica
 
 </div>
 
+## 🛠️ Projects: Support & IT Operations
+
+Small, tested Python projects built to practise the troubleshooting and incident-handling side of technical support. Personal portfolio projects using synthetic or local data only.
+
+| Project | What it does | CI |
+|---------|--------------|----|
+| [**network-triage-toolkit**](https://github.com/ayothedoc3/network-triage-toolkit) | CLI that runs a layered connectivity diagnosis (DNS, TCP, latency, HTTP, TLS expiry, traceroute) and writes a ticket-ready Markdown/JSON incident summary with likely causes and next steps | [![CI](https://github.com/ayothedoc3/network-triage-toolkit/actions/workflows/ci.yml/badge.svg)](https://github.com/ayothedoc3/network-triage-toolkit/actions/workflows/ci.yml) |
+| [**incident-log-analyzer**](https://github.com/ayothedoc3/incident-log-analyzer) | Parses app, auth and firewall logs, detects login bursts, error spikes, timeouts and port scans, and produces a root-cause report with timeline and evidence | [![CI](https://github.com/ayothedoc3/incident-log-analyzer/actions/workflows/ci.yml/badge.svg)](https://github.com/ayothedoc3/incident-log-analyzer/actions/workflows/ci.yml) |
+| [**support-sla-dashboard**](https://github.com/ayothedoc3/support-sla-dashboard) | SQLite-backed SLA reporting: breaches, response/resolution times, escalation rates and business-impact prioritisation, plus an escalation handoff template | [![CI](https://github.com/ayothedoc3/support-sla-dashboard/actions/workflows/ci.yml/badge.svg)](https://github.com/ayothedoc3/support-sla-dashboard/actions/workflows/ci.yml) |
+
 ## 🚀 Current Status
 
 ```javascript
