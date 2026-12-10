@@ -2,11 +2,11 @@
 
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&pause=1000&color=4CAF50&center=true&vCenter=true&width=600&lines=Full-Stack+Developer+%F0%9F%9A%80;Backend+Engineer+%F0%9F%92%BB;Healthcare+Technology+%F0%9F%A5;AI+%26+Automation+Enthusiast+%F0%9F%A4%96)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&pause=1000&color=4CAF50&center=true&vCenter=true&width=600&lines=Healthcare+AI+%F0%9F%8F%A5;IT+Support+%26+Security+%F0%9F%94%92;Healthcare+Technology+%F0%9F%A5;AI+%26+Automation+Enthusiast+%F0%9F%A4%96)](https://git.io/typing-svg)
 
 </div>
 
-I'm a passionate **Full-Stack Developer** with a unique background as a **Medical Doctor (MD, MPH)**. I craft scalable web solutions at the intersection of **AI** and **automation**, specializing in backend systems, healthcare technology, and leveraging both traditional and low-code platforms for efficient development.
+I'm a **Medical Doctor (MD) and Master of Public Health (MPH)**, founder of **Ayothedoc**, working in **healthcare AI, IT support and security**. I craft scalable web solutions at the intersection of **AI** and **automation**, specializing in backend systems, healthcare technology, and leveraging both traditional and low-code platforms for efficient development.
 
 **🏥 Healthcare + 💻 Technology = Building solutions that matter**
 
@@ -37,7 +37,7 @@ Small, tested Python projects built to practise the troubleshooting and incident
 const ayokunle = {
     pronouns: "He/Him",
     background: "Medical Doctor (MD) + Master of Public Health (MPH) → Software Engineer",
-    location: "Kaunas, Lithuania 🇱🇹 | Open to contract work",
+    location: "Vilnius, Lithuania 🇱🇹 | Open to contract work",
     currentFocus: [
         "Backend systems (Node.js, Nest.js)",
         "Healthcare technology & clinical systems", 
@@ -183,8 +183,8 @@ I'm always excited to work on:
 - Full-stack web development
 - Contract work opportunities
 
-📍 **Location:** Kaunas, Lithuania 🇱🇹 | Open to remote work  
-💼 **Availability:** Open to contract work (2 weeks notice)
+📍 **Location:** Vilnius, Lithuania 🇱🇹 | Open to remote work  
+💼 **Availability:** Open to contract work (about 1 week notice)
 
 📧 **Best way to reach me:** [ayothedoc3@gmail.com](mailto:ayothedoc3@gmail.com)
 
